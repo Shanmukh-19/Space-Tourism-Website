@@ -1,0 +1,30 @@
+<div class="section-header">
+  <h2>03 SPACE LAUNCH 101</h2>
+</div>
+<div class="technology-container" *ngIf="technology.length">
+
+  <!-- Numbered Navigation -->
+   <div class = "tech-info-container">
+  <div class="tech-nav">
+    <span 
+      *ngFor="let tech of technology; let i = index"
+      [class.active]="i === selectedIndex"
+      (click)="selectTech(i)">
+      {{ i + 1 }}
+    </span>
+  </div>
+
+  <!-- Text Content -->
+  <div class="tech-info">
+    <h3>THE TERMINOLOGY…</h3>
+    <h1>{{ technology[selectedIndex].name }}</h1>
+    <p>{{ technology[selectedIndex].description }}</p>
+  </div>
+  </div>
+
+  <!-- Image -->
+  <div class="tech-image">
+    <img [src]="technology[selectedIndex].images.portrait" 
+         [alt]="technology[selectedIndex].name">
+  </div>
+</div>

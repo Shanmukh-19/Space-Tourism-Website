@@ -1,0 +1,57 @@
+/* Main container */
+.home-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5rem 8rem;
+  height: calc(100vh - 120px);
+  color: white;
+  overflow: hidden; /* no extra scrollbar */
+}
+
+/* Content */
+.home-content {
+  max-width: 600px; /* widened */
+
+  .subtitle {
+    font-size: 1.2em;
+    font-weight: 200;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0;
+  }
+
+  .title {
+    font-size: 9rem; /* balanced size */
+    font-family: 'Barlow Condensed', sans-serif;
+    margin: 0.5em 0;
+    white-space: nowrap; /* keeps SPACE in one line */
+  }
+
+  .description {
+    font-weight: 100;
+    line-height: 1.6;
+    margin: 0;
+  }
+}
+
+/* Explore Button */
+.explore {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background-color: white;
+  color: black;
+  font-family: 'Bellefair', serif;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease-in-out;
+  flex-shrink: 0;
+}
+
+.explore:hover {
+  box-shadow: 0 0 0 40px rgba(255, 255, 255, 0.2);
+}

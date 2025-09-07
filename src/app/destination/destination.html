@@ -1,0 +1,26 @@
+<div class="destination-header">
+  <h3>01 PICK YOUR DESTINATION</h3>
+</div>
+
+<div class = "planet-container">
+<img [src] = "getSelectedPlanetUrl()" alt = "planet" class = "planet">
+<mat-tab-group [(selectedIndex)]="selectedIndex">
+  <mat-tab *ngFor="let destination of destinations" [label]="destination.name">
+    <div class="destination-content">
+      <h2>{{ destination.name }}</h2>
+      <p>{{ destination.description }}</p>
+
+      <div class="stats">
+        <div>
+          <h4>AVG. DISTANCE</h4>
+          <p>{{ destination.distance }}</p>
+        </div>
+        <div>
+          <h4>EST. TRAVEL TIME</h4>
+          <p>{{ destination.travel }}</p>
+        </div>
+      </div>
+    </div>
+  </mat-tab>
+</mat-tab-group>
+</div>

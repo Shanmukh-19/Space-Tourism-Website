@@ -1,0 +1,24 @@
+<div class="section-header">
+  <h2>02 MEET YOUR CREW</h2>
+</div>
+
+<div class="crew-container" *ngIf="crew.length">
+  <div class="crew-info">
+    <h3>{{ crew[selectedIndex].role }}</h3>
+    <h1>{{ crew[selectedIndex].name }}</h1>
+    <p>{{ crew[selectedIndex].bio }}</p>
+
+    <!-- Dots navigation -->
+    <div class="crew-dots">
+      <span 
+        *ngFor="let member of crew; let i = index"
+        [class.active]="i === selectedIndex"
+        (click)="selectCrew(i)">
+      </span>
+    </div>
+  </div>
+
+  <div class="crew-image">
+    <img [src]="crew[selectedIndex].images.png" [alt]="crew[selectedIndex].name">
+  </div>
+</div>

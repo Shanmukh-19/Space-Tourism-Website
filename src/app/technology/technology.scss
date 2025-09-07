@@ -1,0 +1,78 @@
+.technology-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 80vh;
+  padding: 2rem;
+  color: white;
+  margin: 0;
+}
+
+.tech-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.tech-nav span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid white;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.3s;
+}
+
+.tech-nav span.active {
+  background: white;
+  color: black;
+}
+
+.tech-info {
+  max-width: 40%;
+}
+
+.tech-info h3 {
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  opacity: 0.7;
+}
+
+.tech-info h1 {
+  font-size: 3rem;
+  margin: 1rem 0;
+  font-family: 'Bellefair', serif;
+}
+
+.tech-info p {
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+.tech-image img {
+  max-height: 300px;
+}
+
+.section-header {
+  text-align: left;
+  padding-top: 4rem;
+  padding-left: 2rem;
+}
+
+.section-header h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 2.7px;
+  text-transform: uppercase;
+  color: white;
+  margin-bottom: 0;
+}
+
+.tech-info-container{
+  display: flex;
+  gap: 2rem;
+}
